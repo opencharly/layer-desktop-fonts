@@ -51,7 +51,7 @@ checks.
 - `charly.yml` — the `desktop-fonts:` candy entity (the per-distro `package:`
   arms, the `copr:` repo, and the `check:` assertions) and the embedded
   `desktop-fonts-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
